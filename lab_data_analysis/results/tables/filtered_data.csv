@@ -1,0 +1,547 @@
+show_id,type,title,country,release_year,rating,duration,is_movie
+s0,Movie,Title 0,United States,2016,G,72 min,True
+s3,Movie,Title 3,UK,2020,PG,84 min,True
+s5,TV Show,Title 5,United States,2022,G,98 min,False
+s7,Movie,Title 7,United States,2023,R,98 min,True
+s10,Movie,Title 10,Ukraine,2020,G,123 min,True
+s12,Movie,Title 12,United States,2022,R,121 min,True
+s13,Movie,Title 13,Ukraine,2020,G,126 min,True
+s17,Movie,Title 17,Canada,2023,R,128 min,True
+s18,TV Show,Title 18,UK,2022,G,134 min,False
+s22,TV Show,Title 22,Ukraine,2022,PG,131 min,False
+s27,Movie,Title 27,UK,2021,PG,180 min,True
+s31,Movie,Title 31,Ukraine,2016,PG,157 min,True
+s32,Movie,Title 32,UK,2018,R,83 min,True
+s33,TV Show,Title 33,India,2018,G,174 min,False
+s35,TV Show,Title 35,United States,2018,R,81 min,False
+s37,TV Show,Title 37,United States,2022,G,104 min,False
+s38,Movie,Title 38,India,2019,R,117 min,True
+s39,Movie,Title 39,United States,2021,PG,91 min,True
+s44,Movie,Title 44,India,2021,G,176 min,True
+s47,TV Show,Title 47,UK,2019,G,142 min,False
+s48,TV Show,Title 48,UK,2018,R,74 min,False
+s52,Movie,Title 52,Canada,2016,PG,116 min,True
+s58,TV Show,Title 58,India,2020,PG,84 min,False
+s62,TV Show,Title 62,Canada,2018,G,121 min,False
+s71,TV Show,Title 71,United States,2021,G,138 min,False
+s73,Movie,Title 73,Canada,2016,R,122 min,True
+s74,Movie,Title 74,Ukraine,2016,R,133 min,True
+s79,Movie,Title 79,United States,2020,G,144 min,True
+s87,Movie,Title 87,India,2018,G,139 min,True
+s92,TV Show,Title 92,India,2017,PG,125 min,False
+s94,Movie,Title 94,United States,2023,G,64 min,True
+s100,Movie,Title 100,India,2020,G,159 min,True
+s101,Movie,Title 101,United States,2022,PG,149 min,True
+s107,Movie,Title 107,Ukraine,2017,PG,171 min,True
+s108,Movie,Title 108,United States,2020,R,122 min,True
+s109,TV Show,Title 109,Canada,2019,R,134 min,False
+s112,TV Show,Title 112,Canada,2020,R,151 min,False
+s117,Movie,Title 117,United States,2021,PG,178 min,True
+s118,TV Show,Title 118,Ukraine,2022,PG,135 min,False
+s120,Movie,Title 120,Ukraine,2019,PG,112 min,True
+s121,TV Show,Title 121,United States,2020,G,116 min,False
+s122,Movie,Title 122,India,2021,R,110 min,True
+s126,Movie,Title 126,United States,2016,G,77 min,True
+s129,Movie,Title 129,India,2019,R,68 min,True
+s135,TV Show,Title 135,India,2018,G,169 min,False
+s143,Movie,Title 143,United States,2017,R,133 min,True
+s145,Movie,Title 145,UK,2018,PG,104 min,True
+s148,TV Show,Title 148,United States,2018,R,125 min,False
+s149,TV Show,Title 149,India,2016,PG,90 min,False
+s153,TV Show,Title 153,India,2020,R,150 min,False
+s154,Movie,Title 154,Ukraine,2017,G,123 min,True
+s158,Movie,Title 158,Ukraine,2020,R,85 min,True
+s159,Movie,Title 159,Canada,2018,PG,109 min,True
+s163,TV Show,Title 163,India,2018,G,141 min,False
+s164,Movie,Title 164,India,2019,PG,94 min,True
+s173,TV Show,Title 173,United States,2017,PG,61 min,False
+s174,Movie,Title 174,Canada,2022,G,142 min,True
+s175,TV Show,Title 175,Ukraine,2016,G,159 min,False
+s179,TV Show,Title 179,India,2021,PG,135 min,False
+s181,Movie,Title 181,UK,2022,R,151 min,True
+s183,Movie,Title 183,Ukraine,2018,R,122 min,True
+s185,TV Show,Title 185,UK,2016,PG,95 min,False
+s186,TV Show,Title 186,India,2017,R,104 min,False
+s187,Movie,Title 187,Ukraine,2023,R,117 min,True
+s193,Movie,Title 193,Ukraine,2018,PG,60 min,True
+s194,TV Show,Title 194,Canada,2018,R,89 min,False
+s195,Movie,Title 195,UK,2019,PG,109 min,True
+s197,Movie,Title 197,UK,2019,R,138 min,True
+s200,TV Show,Title 200,United States,2017,PG,80 min,False
+s205,Movie,Title 205,UK,2018,G,161 min,True
+s208,TV Show,Title 208,Canada,2018,PG,120 min,False
+s209,TV Show,Title 209,UK,2023,PG,141 min,False
+s210,Movie,Title 210,UK,2020,PG,147 min,True
+s212,TV Show,Title 212,Canada,2021,G,86 min,False
+s216,Movie,Title 216,UK,2018,PG,126 min,True
+s217,TV Show,Title 217,UK,2021,R,154 min,False
+s221,Movie,Title 221,United States,2023,PG,156 min,True
+s222,TV Show,Title 222,Canada,2023,G,142 min,False
+s226,Movie,Title 226,United States,2022,PG,77 min,True
+s229,Movie,Title 229,Canada,2019,PG,149 min,True
+s233,TV Show,Title 233,India,2017,PG,106 min,False
+s234,Movie,Title 234,Canada,2022,R,70 min,True
+s235,Movie,Title 235,United States,2016,R,170 min,True
+s236,Movie,Title 236,Canada,2017,G,78 min,True
+s239,Movie,Title 239,United States,2021,PG,164 min,True
+s241,TV Show,Title 241,India,2016,G,62 min,False
+s242,TV Show,Title 242,UK,2022,PG,173 min,False
+s245,Movie,Title 245,Ukraine,2018,PG,140 min,True
+s247,Movie,Title 247,Ukraine,2020,R,71 min,True
+s254,TV Show,Title 254,Ukraine,2019,G,179 min,False
+s259,Movie,Title 259,India,2022,PG,176 min,True
+s261,TV Show,Title 261,Canada,2021,PG,128 min,False
+s262,Movie,Title 262,Ukraine,2019,R,109 min,True
+s267,TV Show,Title 267,UK,2023,G,156 min,False
+s268,Movie,Title 268,UK,2023,PG,106 min,True
+s269,Movie,Title 269,United States,2020,PG,104 min,True
+s271,Movie,Title 271,UK,2017,R,123 min,True
+s276,Movie,Title 276,UK,2023,PG,82 min,True
+s277,TV Show,Title 277,India,2020,R,126 min,False
+s278,TV Show,Title 278,UK,2019,G,64 min,False
+s284,Movie,Title 284,India,2023,PG,138 min,True
+s291,TV Show,Title 291,United States,2017,G,79 min,False
+s296,Movie,Title 296,India,2016,PG,96 min,True
+s302,TV Show,Title 302,Canada,2017,PG,165 min,False
+s305,Movie,Title 305,United States,2017,R,166 min,True
+s307,Movie,Title 307,India,2021,R,140 min,True
+s309,TV Show,Title 309,UK,2021,PG,149 min,False
+s311,Movie,Title 311,Canada,2017,PG,72 min,True
+s315,TV Show,Title 315,India,2022,R,159 min,False
+s316,TV Show,Title 316,UK,2018,PG,127 min,False
+s319,Movie,Title 319,UK,2019,R,94 min,True
+s323,Movie,Title 323,Ukraine,2023,G,161 min,True
+s324,Movie,Title 324,Ukraine,2018,G,121 min,True
+s327,TV Show,Title 327,Canada,2021,R,180 min,False
+s330,TV Show,Title 330,United States,2021,G,68 min,False
+s333,Movie,Title 333,India,2017,PG,116 min,True
+s338,TV Show,Title 338,UK,2017,G,171 min,False
+s341,TV Show,Title 341,Canada,2019,R,112 min,False
+s343,Movie,Title 343,United States,2017,PG,178 min,True
+s346,TV Show,Title 346,Canada,2021,R,66 min,False
+s348,TV Show,Title 348,Ukraine,2020,G,90 min,False
+s351,Movie,Title 351,Ukraine,2017,PG,147 min,True
+s352,TV Show,Title 352,India,2021,PG,107 min,False
+s357,TV Show,Title 357,Canada,2021,PG,126 min,False
+s358,Movie,Title 358,Canada,2022,G,129 min,True
+s365,Movie,Title 365,UK,2022,PG,153 min,True
+s369,Movie,Title 369,UK,2017,G,61 min,True
+s370,Movie,Title 370,UK,2016,R,60 min,True
+s371,TV Show,Title 371,UK,2022,PG,124 min,False
+s373,TV Show,Title 373,United States,2021,R,163 min,False
+s375,TV Show,Title 375,UK,2022,G,89 min,False
+s376,Movie,Title 376,United States,2017,G,160 min,True
+s377,Movie,Title 377,UK,2021,R,74 min,True
+s378,Movie,Title 378,Canada,2020,G,116 min,True
+s381,TV Show,Title 381,India,2021,R,172 min,False
+s384,Movie,Title 384,Ukraine,2019,R,139 min,True
+s387,TV Show,Title 387,United States,2023,R,93 min,False
+s388,Movie,Title 388,UK,2019,G,174 min,True
+s389,Movie,Title 389,Ukraine,2023,PG,133 min,True
+s390,TV Show,Title 390,Ukraine,2022,R,92 min,False
+s396,Movie,Title 396,Canada,2020,PG,108 min,True
+s397,TV Show,Title 397,UK,2022,G,180 min,False
+s402,TV Show,Title 402,UK,2021,G,104 min,False
+s403,Movie,Title 403,Canada,2018,PG,180 min,True
+s404,TV Show,Title 404,United States,2022,R,69 min,False
+s407,TV Show,Title 407,United States,2021,G,70 min,False
+s408,Movie,Title 408,UK,2019,R,82 min,True
+s409,Movie,Title 409,India,2018,R,161 min,True
+s414,TV Show,Title 414,India,2016,G,67 min,False
+s418,Movie,Title 418,India,2020,R,175 min,True
+s419,Movie,Title 419,UK,2016,R,169 min,True
+s421,Movie,Title 421,UK,2021,G,129 min,True
+s428,Movie,Title 428,UK,2019,PG,167 min,True
+s429,Movie,Title 429,India,2022,G,60 min,True
+s431,TV Show,Title 431,Canada,2022,G,156 min,False
+s432,Movie,Title 432,UK,2023,PG,125 min,True
+s433,TV Show,Title 433,Canada,2019,PG,82 min,False
+s437,TV Show,Title 437,Canada,2018,PG,85 min,False
+s438,TV Show,Title 438,India,2022,R,82 min,False
+s439,Movie,Title 439,India,2018,R,142 min,True
+s440,TV Show,Title 440,Canada,2020,R,119 min,False
+s441,TV Show,Title 441,UK,2022,R,120 min,False
+s444,Movie,Title 444,UK,2023,PG,143 min,True
+s445,Movie,Title 445,Canada,2021,R,105 min,True
+s446,TV Show,Title 446,United States,2020,PG,147 min,False
+s447,TV Show,Title 447,India,2018,G,166 min,False
+s450,Movie,Title 450,United States,2022,PG,68 min,True
+s451,TV Show,Title 451,United States,2022,PG,176 min,False
+s452,Movie,Title 452,United States,2023,R,138 min,True
+s453,Movie,Title 453,United States,2019,PG,141 min,True
+s459,Movie,Title 459,Ukraine,2016,R,115 min,True
+s461,TV Show,Title 461,UK,2016,R,131 min,False
+s462,Movie,Title 462,Ukraine,2020,G,68 min,True
+s464,Movie,Title 464,United States,2016,R,119 min,True
+s465,TV Show,Title 465,UK,2023,G,75 min,False
+s468,Movie,Title 468,India,2017,R,137 min,True
+s473,Movie,Title 473,Canada,2019,R,178 min,True
+s476,TV Show,Title 476,Ukraine,2020,G,124 min,False
+s489,Movie,Title 489,India,2023,R,129 min,True
+s491,TV Show,Title 491,Canada,2021,PG,152 min,False
+s493,Movie,Title 493,Ukraine,2018,G,120 min,True
+s494,TV Show,Title 494,United States,2018,G,118 min,False
+s496,TV Show,Title 496,UK,2018,G,157 min,False
+s498,TV Show,Title 498,Canada,2019,PG,75 min,False
+s499,TV Show,Title 499,UK,2018,R,95 min,False
+s504,TV Show,Title 504,United States,2017,G,105 min,False
+s507,Movie,Title 507,United States,2020,G,136 min,True
+s508,Movie,Title 508,India,2021,G,138 min,True
+s509,Movie,Title 509,UK,2023,R,155 min,True
+s511,TV Show,Title 511,United States,2021,PG,155 min,False
+s513,TV Show,Title 513,India,2020,PG,74 min,False
+s515,Movie,Title 515,Canada,2022,R,103 min,True
+s516,TV Show,Title 516,India,2020,PG,166 min,False
+s520,Movie,Title 520,Canada,2016,PG,124 min,True
+s521,Movie,Title 521,India,2023,PG,114 min,True
+s523,TV Show,Title 523,United States,2023,G,104 min,False
+s532,TV Show,Title 532,Canada,2017,R,159 min,False
+s534,Movie,Title 534,Ukraine,2017,PG,82 min,True
+s536,TV Show,Title 536,UK,2016,R,131 min,False
+s537,Movie,Title 537,India,2020,PG,98 min,True
+s538,Movie,Title 538,Ukraine,2023,R,83 min,True
+s540,TV Show,Title 540,India,2020,R,159 min,False
+s543,Movie,Title 543,Canada,2016,PG,67 min,True
+s545,TV Show,Title 545,India,2020,G,75 min,False
+s546,TV Show,Title 546,India,2021,R,115 min,False
+s549,Movie,Title 549,United States,2019,R,97 min,True
+s550,Movie,Title 550,Canada,2018,PG,174 min,True
+s555,Movie,Title 555,Ukraine,2018,R,81 min,True
+s557,Movie,Title 557,Canada,2020,PG,90 min,True
+s558,Movie,Title 558,UK,2021,G,157 min,True
+s561,Movie,Title 561,Ukraine,2020,G,133 min,True
+s562,TV Show,Title 562,United States,2021,R,89 min,False
+s563,TV Show,Title 563,Canada,2023,G,163 min,False
+s564,Movie,Title 564,Ukraine,2018,G,158 min,True
+s567,TV Show,Title 567,UK,2023,PG,157 min,False
+s571,Movie,Title 571,Canada,2020,G,76 min,True
+s572,TV Show,Title 572,Ukraine,2018,R,109 min,False
+s574,Movie,Title 574,Canada,2020,G,175 min,True
+s578,Movie,Title 578,UK,2023,PG,139 min,True
+s580,Movie,Title 580,India,2021,PG,108 min,True
+s583,TV Show,Title 583,Ukraine,2019,R,63 min,False
+s584,TV Show,Title 584,India,2017,G,119 min,False
+s589,TV Show,Title 589,Canada,2023,G,73 min,False
+s593,Movie,Title 593,UK,2022,G,120 min,True
+s598,Movie,Title 598,Canada,2018,R,92 min,True
+s604,TV Show,Title 604,United States,2020,PG,165 min,False
+s605,TV Show,Title 605,Canada,2016,PG,64 min,False
+s606,TV Show,Title 606,United States,2020,G,123 min,False
+s608,Movie,Title 608,United States,2022,R,158 min,True
+s609,TV Show,Title 609,Canada,2020,G,152 min,False
+s610,TV Show,Title 610,India,2018,G,107 min,False
+s614,Movie,Title 614,India,2018,PG,114 min,True
+s618,TV Show,Title 618,India,2021,R,74 min,False
+s620,Movie,Title 620,India,2017,G,155 min,True
+s621,TV Show,Title 621,Ukraine,2018,G,163 min,False
+s622,TV Show,Title 622,United States,2017,PG,173 min,False
+s629,Movie,Title 629,India,2021,R,74 min,True
+s631,TV Show,Title 631,India,2021,PG,102 min,False
+s637,TV Show,Title 637,India,2021,G,100 min,False
+s642,Movie,Title 642,Ukraine,2021,R,104 min,True
+s643,TV Show,Title 643,Ukraine,2017,PG,125 min,False
+s645,TV Show,Title 645,Ukraine,2022,R,73 min,False
+s647,TV Show,Title 647,United States,2017,R,139 min,False
+s649,TV Show,Title 649,India,2022,R,141 min,False
+s651,Movie,Title 651,UK,2022,PG,134 min,True
+s658,TV Show,Title 658,India,2021,R,170 min,False
+s669,TV Show,Title 669,Canada,2020,G,144 min,False
+s670,TV Show,Title 670,Canada,2017,PG,176 min,False
+s674,Movie,Title 674,United States,2020,G,130 min,True
+s676,Movie,Title 676,Canada,2019,R,82 min,True
+s677,TV Show,Title 677,Canada,2019,PG,85 min,False
+s682,Movie,Title 682,India,2020,R,109 min,True
+s685,Movie,Title 685,India,2019,G,154 min,True
+s694,TV Show,Title 694,Ukraine,2018,G,180 min,False
+s695,Movie,Title 695,Ukraine,2022,G,136 min,True
+s698,Movie,Title 698,UK,2021,G,109 min,True
+s699,TV Show,Title 699,UK,2018,PG,170 min,False
+s702,Movie,Title 702,UK,2020,PG,125 min,True
+s703,TV Show,Title 703,Canada,2023,G,137 min,False
+s704,Movie,Title 704,India,2019,G,164 min,True
+s705,TV Show,Title 705,UK,2018,R,160 min,False
+s707,Movie,Title 707,Ukraine,2018,R,151 min,True
+s708,TV Show,Title 708,Ukraine,2016,G,165 min,False
+s712,Movie,Title 712,UK,2018,R,132 min,True
+s714,TV Show,Title 714,Ukraine,2016,R,101 min,False
+s717,TV Show,Title 717,United States,2021,PG,98 min,False
+s719,TV Show,Title 719,United States,2018,G,87 min,False
+s735,Movie,Title 735,India,2022,PG,110 min,True
+s749,Movie,Title 749,United States,2023,R,142 min,True
+s751,Movie,Title 751,UK,2023,G,91 min,True
+s753,TV Show,Title 753,United States,2018,PG,63 min,False
+s755,TV Show,Title 755,UK,2022,G,165 min,False
+s756,TV Show,Title 756,UK,2017,PG,116 min,False
+s759,Movie,Title 759,UK,2023,PG,118 min,True
+s760,TV Show,Title 760,Ukraine,2023,G,136 min,False
+s764,Movie,Title 764,Canada,2021,R,158 min,True
+s772,Movie,Title 772,United States,2020,G,71 min,True
+s775,Movie,Title 775,Ukraine,2019,G,171 min,True
+s792,Movie,Title 792,Canada,2018,PG,156 min,True
+s795,TV Show,Title 795,United States,2017,PG,179 min,False
+s797,Movie,Title 797,India,2020,R,66 min,True
+s798,TV Show,Title 798,Canada,2016,G,123 min,False
+s799,Movie,Title 799,UK,2016,G,128 min,True
+s802,Movie,Title 802,United States,2021,R,104 min,True
+s808,TV Show,Title 808,Canada,2022,G,74 min,False
+s813,Movie,Title 813,United States,2021,R,113 min,True
+s814,Movie,Title 814,United States,2016,R,72 min,True
+s821,TV Show,Title 821,United States,2021,PG,65 min,False
+s824,Movie,Title 824,Canada,2018,PG,73 min,True
+s825,TV Show,Title 825,UK,2020,G,106 min,False
+s833,Movie,Title 833,Ukraine,2016,PG,119 min,True
+s835,TV Show,Title 835,Canada,2018,G,102 min,False
+s836,TV Show,Title 836,Ukraine,2023,R,97 min,False
+s840,TV Show,Title 840,Ukraine,2021,R,160 min,False
+s841,TV Show,Title 841,India,2016,G,120 min,False
+s842,TV Show,Title 842,Ukraine,2020,G,110 min,False
+s845,TV Show,Title 845,Ukraine,2018,PG,151 min,False
+s849,TV Show,Title 849,India,2023,G,173 min,False
+s852,TV Show,Title 852,India,2017,R,64 min,False
+s853,Movie,Title 853,Canada,2022,R,142 min,True
+s855,Movie,Title 855,United States,2021,PG,111 min,True
+s858,TV Show,Title 858,UK,2018,R,100 min,False
+s859,TV Show,Title 859,United States,2018,G,173 min,False
+s860,Movie,Title 860,United States,2018,PG,101 min,True
+s861,Movie,Title 861,India,2022,R,111 min,True
+s865,Movie,Title 865,India,2019,G,111 min,True
+s866,TV Show,Title 866,Ukraine,2018,PG,68 min,False
+s871,TV Show,Title 871,United States,2019,R,98 min,False
+s872,TV Show,Title 872,Canada,2017,R,156 min,False
+s874,Movie,Title 874,UK,2019,G,141 min,True
+s876,Movie,Title 876,United States,2021,G,104 min,True
+s880,Movie,Title 880,India,2017,PG,64 min,True
+s881,TV Show,Title 881,India,2019,G,171 min,False
+s887,Movie,Title 887,Ukraine,2023,PG,92 min,True
+s888,TV Show,Title 888,United States,2017,PG,98 min,False
+s901,TV Show,Title 901,UK,2023,PG,154 min,False
+s907,Movie,Title 907,Ukraine,2020,G,110 min,True
+s908,Movie,Title 908,United States,2023,R,95 min,True
+s909,TV Show,Title 909,Canada,2023,PG,138 min,False
+s910,TV Show,Title 910,India,2019,PG,143 min,False
+s913,Movie,Title 913,United States,2019,R,165 min,True
+s914,TV Show,Title 914,Ukraine,2020,PG,113 min,False
+s916,Movie,Title 916,UK,2018,PG,167 min,True
+s917,TV Show,Title 917,UK,2016,G,71 min,False
+s918,Movie,Title 918,India,2017,G,141 min,True
+s923,Movie,Title 923,Canada,2020,G,82 min,True
+s926,Movie,Title 926,Ukraine,2016,PG,148 min,True
+s927,Movie,Title 927,India,2020,R,146 min,True
+s933,Movie,Title 933,Ukraine,2023,R,64 min,True
+s934,TV Show,Title 934,India,2020,PG,99 min,False
+s935,Movie,Title 935,Canada,2020,G,62 min,True
+s936,Movie,Title 936,Ukraine,2016,R,72 min,True
+s937,TV Show,Title 937,Canada,2016,R,121 min,False
+s939,Movie,Title 939,UK,2021,PG,120 min,True
+s940,Movie,Title 940,UK,2018,G,128 min,True
+s955,TV Show,Title 955,UK,2020,R,170 min,False
+s956,TV Show,Title 956,Canada,2017,G,148 min,False
+s958,TV Show,Title 958,United States,2020,G,130 min,False
+s959,Movie,Title 959,India,2023,R,140 min,True
+s960,TV Show,Title 960,UK,2016,R,116 min,False
+s964,TV Show,Title 964,Ukraine,2016,G,123 min,False
+s967,Movie,Title 967,India,2016,PG,130 min,True
+s968,Movie,Title 968,Ukraine,2019,PG,62 min,True
+s969,TV Show,Title 969,United States,2017,PG,167 min,False
+s970,TV Show,Title 970,India,2022,G,148 min,False
+s973,TV Show,Title 973,India,2022,G,61 min,False
+s974,Movie,Title 974,India,2020,G,180 min,True
+s975,TV Show,Title 975,Canada,2023,PG,174 min,False
+s980,Movie,Title 980,Canada,2016,G,109 min,True
+s988,TV Show,Title 988,India,2017,PG,126 min,False
+s989,TV Show,Title 989,Ukraine,2022,R,104 min,False
+s991,Movie,Title 991,United States,2023,R,178 min,True
+s999,TV Show,Title 999,UK,2022,PG,152 min,False
+s1001,Movie,Title 1001,United States,2016,G,124 min,True
+s1004,TV Show,Title 1004,Canada,2021,PG,147 min,False
+s1005,Movie,Title 1005,Ukraine,2017,R,155 min,True
+s1006,Movie,Title 1006,UK,2022,R,177 min,True
+s1013,TV Show,Title 1013,India,2021,PG,124 min,False
+s1014,Movie,Title 1014,Canada,2020,PG,178 min,True
+s1016,TV Show,Title 1016,UK,2017,G,154 min,False
+s1017,TV Show,Title 1017,Canada,2020,R,156 min,False
+s1018,Movie,Title 1018,United States,2016,R,94 min,True
+s1023,Movie,Title 1023,India,2020,G,130 min,True
+s1024,TV Show,Title 1024,UK,2016,G,120 min,False
+s1025,TV Show,Title 1025,Ukraine,2023,R,160 min,False
+s1030,Movie,Title 1030,UK,2016,PG,128 min,True
+s1032,TV Show,Title 1032,Ukraine,2019,R,163 min,False
+s1036,TV Show,Title 1036,UK,2023,PG,63 min,False
+s1037,TV Show,Title 1037,India,2020,G,89 min,False
+s1038,TV Show,Title 1038,United States,2021,G,66 min,False
+s1041,TV Show,Title 1041,United States,2017,G,153 min,False
+s1042,TV Show,Title 1042,Ukraine,2018,R,177 min,False
+s1046,Movie,Title 1046,Canada,2019,R,63 min,True
+s1047,Movie,Title 1047,Canada,2018,R,75 min,True
+s1052,TV Show,Title 1052,India,2018,PG,116 min,False
+s1060,TV Show,Title 1060,Canada,2018,R,150 min,False
+s1061,Movie,Title 1061,India,2018,G,93 min,True
+s1064,Movie,Title 1064,Canada,2019,PG,112 min,True
+s1066,Movie,Title 1066,United States,2020,G,93 min,True
+s1067,Movie,Title 1067,UK,2019,G,74 min,True
+s1070,TV Show,Title 1070,India,2022,G,139 min,False
+s1071,Movie,Title 1071,UK,2018,R,113 min,True
+s1073,Movie,Title 1073,Canada,2018,R,99 min,True
+s1079,Movie,Title 1079,India,2022,PG,96 min,True
+s1081,TV Show,Title 1081,UK,2022,PG,88 min,False
+s1082,Movie,Title 1082,Canada,2020,G,155 min,True
+s1091,Movie,Title 1091,UK,2018,PG,176 min,True
+s1093,Movie,Title 1093,UK,2023,G,82 min,True
+s1096,Movie,Title 1096,Canada,2017,G,146 min,True
+s1099,TV Show,Title 1099,India,2018,PG,179 min,False
+s1100,TV Show,Title 1100,India,2019,R,149 min,False
+s1101,Movie,Title 1101,United States,2018,G,128 min,True
+s1102,Movie,Title 1102,UK,2018,R,65 min,True
+s1104,Movie,Title 1104,Ukraine,2017,PG,142 min,True
+s1105,Movie,Title 1105,UK,2019,G,88 min,True
+s1108,TV Show,Title 1108,Ukraine,2018,PG,117 min,False
+s1109,Movie,Title 1109,Canada,2018,R,124 min,True
+s1116,Movie,Title 1116,United States,2018,G,162 min,True
+s1117,Movie,Title 1117,Ukraine,2018,G,167 min,True
+s1119,Movie,Title 1119,United States,2018,G,146 min,True
+s1122,TV Show,Title 1122,Canada,2017,PG,68 min,False
+s1127,Movie,Title 1127,Canada,2022,G,67 min,True
+s1129,TV Show,Title 1129,India,2016,PG,142 min,False
+s1130,Movie,Title 1130,India,2019,G,154 min,True
+s1131,TV Show,Title 1131,UK,2017,R,152 min,False
+s1132,Movie,Title 1132,India,2022,R,124 min,True
+s1135,Movie,Title 1135,United States,2021,R,82 min,True
+s1136,Movie,Title 1136,Canada,2021,R,118 min,True
+s1138,Movie,Title 1138,India,2016,R,176 min,True
+s1145,Movie,Title 1145,Canada,2017,PG,91 min,True
+s1150,Movie,Title 1150,United States,2022,R,108 min,True
+s1153,TV Show,Title 1153,Ukraine,2021,G,162 min,False
+s1154,Movie,Title 1154,Ukraine,2016,R,84 min,True
+s1155,TV Show,Title 1155,UK,2018,R,120 min,False
+s1157,TV Show,Title 1157,Ukraine,2023,G,110 min,False
+s1161,TV Show,Title 1161,Ukraine,2019,PG,160 min,False
+s1164,Movie,Title 1164,UK,2020,G,73 min,True
+s1167,Movie,Title 1167,Ukraine,2018,R,159 min,True
+s1168,TV Show,Title 1168,Ukraine,2018,PG,73 min,False
+s1171,TV Show,Title 1171,United States,2018,R,110 min,False
+s1172,TV Show,Title 1172,United States,2020,R,101 min,False
+s1174,TV Show,Title 1174,UK,2021,G,141 min,False
+s1180,Movie,Title 1180,Canada,2022,R,95 min,True
+s1182,Movie,Title 1182,UK,2018,R,65 min,True
+s1186,Movie,Title 1186,Canada,2017,R,124 min,True
+s1193,Movie,Title 1193,UK,2020,R,95 min,True
+s1194,Movie,Title 1194,India,2018,PG,146 min,True
+s1196,Movie,Title 1196,India,2022,G,124 min,True
+s1201,TV Show,Title 1201,United States,2018,G,63 min,False
+s1204,TV Show,Title 1204,UK,2016,R,128 min,False
+s1207,TV Show,Title 1207,UK,2018,PG,77 min,False
+s1208,Movie,Title 1208,Canada,2023,G,116 min,True
+s1211,Movie,Title 1211,Canada,2016,G,158 min,True
+s1212,Movie,Title 1212,India,2020,R,73 min,True
+s1217,Movie,Title 1217,Ukraine,2023,PG,61 min,True
+s1218,TV Show,Title 1218,Canada,2016,R,83 min,False
+s1220,TV Show,Title 1220,UK,2019,R,101 min,False
+s1221,TV Show,Title 1221,Canada,2020,G,78 min,False
+s1225,TV Show,Title 1225,Canada,2017,G,150 min,False
+s1227,Movie,Title 1227,India,2020,G,68 min,True
+s1228,TV Show,Title 1228,United States,2021,G,152 min,False
+s1233,Movie,Title 1233,Canada,2019,PG,103 min,True
+s1238,Movie,Title 1238,Canada,2023,R,102 min,True
+s1244,TV Show,Title 1244,India,2018,G,82 min,False
+s1250,Movie,Title 1250,Canada,2016,R,105 min,True
+s1252,Movie,Title 1252,Canada,2016,G,164 min,True
+s1253,Movie,Title 1253,India,2019,PG,86 min,True
+s1255,TV Show,Title 1255,India,2019,R,149 min,False
+s1258,TV Show,Title 1258,United States,2020,G,61 min,False
+s1259,TV Show,Title 1259,India,2021,R,179 min,False
+s1262,Movie,Title 1262,UK,2017,G,128 min,True
+s1263,TV Show,Title 1263,United States,2022,R,100 min,False
+s1267,TV Show,Title 1267,Ukraine,2023,G,64 min,False
+s1277,Movie,Title 1277,Canada,2023,R,121 min,True
+s1278,Movie,Title 1278,India,2017,PG,79 min,True
+s1279,TV Show,Title 1279,UK,2016,R,84 min,False
+s1284,TV Show,Title 1284,United States,2020,R,85 min,False
+s1285,Movie,Title 1285,Canada,2019,R,147 min,True
+s1286,TV Show,Title 1286,Ukraine,2022,G,71 min,False
+s1287,Movie,Title 1287,UK,2019,PG,108 min,True
+s1288,TV Show,Title 1288,Canada,2022,R,74 min,False
+s1291,Movie,Title 1291,India,2018,PG,100 min,True
+s1293,Movie,Title 1293,India,2023,R,131 min,True
+s1296,Movie,Title 1296,Canada,2018,R,98 min,True
+s1297,TV Show,Title 1297,Ukraine,2020,R,64 min,False
+s1299,Movie,Title 1299,Ukraine,2023,G,89 min,True
+s1304,Movie,Title 1304,India,2017,PG,131 min,True
+s1306,Movie,Title 1306,Ukraine,2019,G,166 min,True
+s1309,TV Show,Title 1309,Ukraine,2020,PG,109 min,False
+s1312,TV Show,Title 1312,India,2016,PG,74 min,False
+s1314,Movie,Title 1314,India,2018,R,111 min,True
+s1315,TV Show,Title 1315,United States,2018,PG,94 min,False
+s1319,TV Show,Title 1319,Ukraine,2022,PG,94 min,False
+s1323,TV Show,Title 1323,India,2018,G,95 min,False
+s1325,TV Show,Title 1325,United States,2021,R,77 min,False
+s1329,Movie,Title 1329,Canada,2018,PG,111 min,True
+s1330,TV Show,Title 1330,Ukraine,2021,R,140 min,False
+s1331,Movie,Title 1331,United States,2016,R,121 min,True
+s1332,Movie,Title 1332,India,2022,R,66 min,True
+s1338,TV Show,Title 1338,UK,2017,G,124 min,False
+s1342,Movie,Title 1342,United States,2020,G,167 min,True
+s1346,Movie,Title 1346,Canada,2023,PG,93 min,True
+s1348,TV Show,Title 1348,Ukraine,2022,G,65 min,False
+s1350,TV Show,Title 1350,Ukraine,2017,R,63 min,False
+s1352,TV Show,Title 1352,India,2017,PG,122 min,False
+s1354,Movie,Title 1354,UK,2017,G,71 min,True
+s1356,Movie,Title 1356,United States,2019,PG,105 min,True
+s1364,TV Show,Title 1364,India,2017,PG,75 min,False
+s1368,Movie,Title 1368,India,2022,PG,124 min,True
+s1369,TV Show,Title 1369,UK,2021,PG,159 min,False
+s1370,Movie,Title 1370,UK,2021,PG,128 min,True
+s1377,Movie,Title 1377,UK,2019,R,139 min,True
+s1379,TV Show,Title 1379,United States,2017,PG,153 min,False
+s1382,Movie,Title 1382,Ukraine,2018,R,106 min,True
+s1384,Movie,Title 1384,Canada,2023,R,138 min,True
+s1386,TV Show,Title 1386,Canada,2022,G,63 min,False
+s1389,TV Show,Title 1389,UK,2021,G,114 min,False
+s1398,Movie,Title 1398,India,2017,G,152 min,True
+s1401,TV Show,Title 1401,United States,2018,G,108 min,False
+s1402,TV Show,Title 1402,UK,2017,G,109 min,False
+s1404,TV Show,Title 1404,United States,2020,PG,104 min,False
+s1405,TV Show,Title 1405,Ukraine,2018,G,143 min,False
+s1406,Movie,Title 1406,India,2016,R,140 min,True
+s1408,Movie,Title 1408,Ukraine,2022,R,81 min,True
+s1409,Movie,Title 1409,Canada,2020,G,139 min,True
+s1414,TV Show,Title 1414,Canada,2016,R,67 min,False
+s1415,Movie,Title 1415,UK,2020,G,87 min,True
+s1420,Movie,Title 1420,United States,2016,G,147 min,True
+s1425,Movie,Title 1425,India,2017,G,176 min,True
+s1426,TV Show,Title 1426,Ukraine,2020,PG,77 min,False
+s1429,TV Show,Title 1429,India,2023,G,167 min,False
+s1430,Movie,Title 1430,India,2019,PG,87 min,True
+s1431,Movie,Title 1431,United States,2019,PG,147 min,True
+s1432,Movie,Title 1432,Canada,2018,PG,97 min,True
+s1433,TV Show,Title 1433,India,2023,PG,110 min,False
+s1434,Movie,Title 1434,Ukraine,2023,G,180 min,True
+s1436,Movie,Title 1436,Ukraine,2017,PG,145 min,True
+s1437,TV Show,Title 1437,UK,2021,PG,177 min,False
+s1439,Movie,Title 1439,United States,2023,G,128 min,True
+s1442,Movie,Title 1442,India,2018,R,162 min,True
+s1443,Movie,Title 1443,Canada,2018,G,152 min,True
+s1444,Movie,Title 1444,Canada,2023,PG,161 min,True
+s1445,Movie,Title 1445,India,2021,PG,77 min,True
+s1446,Movie,Title 1446,Ukraine,2016,G,75 min,True
+s1447,TV Show,Title 1447,United States,2022,G,136 min,False
+s1449,Movie,Title 1449,Canada,2020,PG,116 min,True
+s1450,TV Show,Title 1450,Ukraine,2016,G,80 min,False
+s1451,TV Show,Title 1451,United States,2017,PG,87 min,False
+s1457,TV Show,Title 1457,UK,2019,G,111 min,False
+s1458,Movie,Title 1458,UK,2018,PG,147 min,True
+s1460,Movie,Title 1460,India,2017,PG,173 min,True
+s1464,Movie,Title 1464,India,2022,R,80 min,True
+s1466,TV Show,Title 1466,United States,2019,R,69 min,False
+s1468,TV Show,Title 1468,United States,2020,PG,124 min,False
+s1470,TV Show,Title 1470,UK,2020,PG,75 min,False
+s1473,Movie,Title 1473,Canada,2019,R,110 min,True
+s1477,Movie,Title 1477,United States,2018,G,175 min,True
+s1478,TV Show,Title 1478,Canada,2023,PG,110 min,False
+s1479,Movie,Title 1479,UK,2018,PG,125 min,True
+s1483,Movie,Title 1483,Canada,2017,G,175 min,True
+s1484,TV Show,Title 1484,Ukraine,2019,G,159 min,False
+s1487,TV Show,Title 1487,India,2017,R,91 min,False
+s1488,Movie,Title 1488,UK,2020,G,129 min,True
+s1493,Movie,Title 1493,UK,2023,PG,100 min,True
+s1497,Movie,Title 1497,UK,2018,G,117 min,True
+s1499,TV Show,Title 1499,Ukraine,2019,G,75 min,False
